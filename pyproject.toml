@@ -1,0 +1,32 @@
+[project]
+name = "dspy-logits"
+version = "0.1.0"
+description = "DSPy adapters that fill annotated fields with log probabilities from LM responses."
+readme = "README.md"
+authors = [
+    { name = "Bulat", email = "lb6557@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dspy>=3.0.4",
+    "pydantic>=2.12.4",
+]
+keywords = ["dspy", "llm", "logprobs", "pydantic"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+]
+[project.urls]
+Homepage = "https://github.com/kineticcookie/dspy-logits"
+Repository = "https://github.com/kineticcookie/dspy-logits"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.1",
+    "ruff>=0.14.5",
+]
